@@ -1,0 +1,34 @@
+{
+  "name": "reles-escritorio",
+  "productName": "Reles",
+  "version": "1.0.0",
+  "description": "Control y programación de 4 relés por Bluetooth",
+  "author": "MDMBOT-cyber",
+  "license": "MIT",
+  "private": true,
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron .",
+    "mac": "electron-builder --mac",
+    "windows": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.mdmbotcyber.reles.escritorio",
+    "files": ["app/**"],
+    "directories": { "output": "salida" },
+    "npmRebuild": false,
+    "mac": {
+      "target": ["zip"],
+      "category": "public.app-category.utilities",
+      "identity": "-",
+      "icon": "build/icon.icns",
+      "extendInfo": { "NSBluetoothAlwaysUsageDescription": "Se usa para encender y apagar los relés de tu placa." }
+    },
+    "win": { "target": ["nsis"], "icon": "build/icon.ico" },
+    "nsis": { "oneClick": true, "perMachine": false, "shortcutName": "Relés" }
+  }
+}
