@@ -13,15 +13,17 @@ También sirve para cualquier otro proyecto con una placa de 4 relés compatible
 
 ## Descargas
 
-La app de Android se baja directo de acá. Las de Mac y Windows se publican en [Releases](../../releases); si todavía no aparecen, se pueden compilar con las instrucciones de más abajo.
-
 | Equipo | Archivo |
 |---|---|
-| Android 6 o posterior | [`Reles-Android.apk`](https://github.com/MDMBOT-cyber/Zaparelay/raw/main/descargas/Reles-Android.apk) |
-| Mac con chip Apple (M1 o posterior) | `Reles-Mac-Apple-Silicon.zip` |
-| Mac con Intel | `Reles-Mac-Intel.zip` |
-| Windows 10 u 11 de 64 bits | `Instalar-Reles-Windows.exe` |
-| iPhone | Hay que compilarla con Xcode: ver [iPhone](#iphone-ios) |
+| Android 6 o posterior | [Reles-Android.apk](https://github.com/MDMBOT-cyber/Zaparelay/raw/main/descargas/Reles-Android.apk) |
+| Mac con chip Apple (M1 o posterior) | [Reles-Mac-Apple-Silicon.tar.xz](https://github.com/MDMBOT-cyber/Zaparelay/raw/main/descargas/Reles-Mac-Apple-Silicon.tar.xz) |
+| Mac con Intel | [Reles-Mac-Intel.tar.xz](https://github.com/MDMBOT-cyber/Zaparelay/raw/main/descargas/Reles-Mac-Intel.tar.xz) |
+| Windows 10 u 11 de 64 bits | [Instalar-Reles-Windows.exe](https://github.com/MDMBOT-cyber/Zaparelay/raw/main/descargas/Instalar-Reles-Windows.exe) |
+| iPhone y iPad (iOS 16 o posterior) | [Reles-iPhone-sin-firmar.ipa](https://github.com/MDMBOT-cyber/Zaparelay/raw/main/descargas/Reles-iPhone-sin-firmar.ipa) |
+
+**El archivo de iPhone no se instala tocándolo.** Apple exige que cada persona lo firme con su propio Apple ID, usando un programa de instalación desde una computadora, o que compile la app [con Xcode](#iphone-ios). Con una cuenta gratis vence a los 7 días.
+
+En Mac, abrí el archivo descargado para descomprimirlo y arrastrá **Reles** a Aplicaciones. Las sumas para verificar las descargas están en [SHA256.txt](descargas/SHA256.txt).
 
 Las apps no tienen firma paga, así que el sistema muestra un aviso la primera vez:
 
@@ -31,7 +33,7 @@ Las apps no tienen firma paga, así que el sistema muestra un aviso la primera v
 
 Descargalas solo desde este repositorio.
 
-**Estado de las pruebas:** iPhone y Mac con chip Apple se probaron con una placa real. Android, Windows, Mac Intel y ESP8266 compilan, pero todavía no se probaron en equipos reales. Si la probás, contá cómo te fue en [Issues](../../issues).
+**Estado de las pruebas:** iPhone y Mac con chip Apple se probaron con una placa real. Android, Windows, Mac Intel, ESP8266 y el archivo `.ipa` de iPhone todavía no se probaron en equipos reales. Si la probás, contá cómo te fue en [Issues](../../issues).
 
 ## Seguridad
 

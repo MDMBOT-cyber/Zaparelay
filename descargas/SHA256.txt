@@ -1,0 +1,5 @@
+a1b8eb3a2b0cba15706a4c1c4df4e612c3891b7ce3ba8b1450927e697320289e  Reles-Android.apk
+21bf3b44e6f900c007de58902f73cf9661d5fb277c07bf45d925a27477e42835  Reles-iPhone-sin-firmar.ipa
+c0406d143d1030bed1ee6b33443b3ce5e5918e2ddb99560105a0797e9f03a488  Reles-Mac-Apple-Silicon.tar.xz
+4d03d859b3eccb50e011626ee8c724928e9bfa8635f80150b6170f1951de7bf7  Reles-Mac-Intel.tar.xz
+4ab24674eaf78028a48e69219f8173b947c648ccce9a6220a3c62d801afc220e  Instalar-Reles-Windows.exe
