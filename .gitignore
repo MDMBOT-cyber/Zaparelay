@@ -9,3 +9,4 @@ xcuserdata/
 android/salida/
 *.jks
 *.apk
+!descargas/Reles-Android.apk
